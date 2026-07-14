@@ -1,0 +1,25 @@
+# Archivos del cliente (privados)
+inputs/*.docx
+inputs/*.DONE.docx
+
+# PDFs compilados
+outputs/*.pdf
+
+# Archivos auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.pdf
+
+# Excepciones — mantener las carpetas vacías
+!inputs/.gitkeep
+!outputs/.gitkeep

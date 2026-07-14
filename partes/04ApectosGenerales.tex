@@ -5,55 +5,144 @@
 % *************************
 
 \section{Problema de Investigación}
-\subsection{Descripción del problema}
-En esta sección  de detalla desde el punto de vista más genérico (mundial) hasta llegar al problema local que nos afecta.\
 
-Nos podemos apoyar de herramientas como árbol de problemas (Efectos, Problema, Causas); o también a AQP (causas; [A donde, Quien, Problema]; Consecuencias; aporte {P y [causa - consecuencia -aporte ]en Q de A}) como posible titulo.\
+\subsection{Descripción del problema}
+
+En la actualidad, el almacenamiento digital constituye la base de los sistemas computacionales modernos, donde la información generada por aplicaciones, plataformas y sistemas empresariales se conserva bajo formatos estructurados mediante mecanismos organizados, que garantizan su preservación, acceso y procesamiento. Desde la perspectiva del cómputo, los datos se representan como secuencias de bits y bytes, posteriormente organizados en registros, bloques y estructuras de almacenamiento. Sin embargo, a medida que el volumen de información se incrementa, los sistemas enfrentan crecientes dificultades para lograr una recuperación rápida y eficiente. En escenarios donde las bases de datos gestionan grandes cantidades de registros y múltiples solicitudes concurrentes, las operaciones de búsqueda tienden a elevar los tiempos de respuesta y, en consecuencia, deterioran el rendimiento global del sistema.
+
+Como solución a esta situación surgen mecanismos especializados de acceso a datos, que son conocidos como índices, cuyo objetivo es facilitar la localización y la recuperación adecuada de la información en las bases de datos. Los índices permiten la disminución de los tiempos de búsqueda a través de estructuras organizadas que permiten un acceso ágil a los registros concretos, a partir de distintas estrategias y de algoritmos de búsqueda. Se conocen distintos tipos de índices y métodos de búsqueda aplicables en los sistemas de bases de datos como índices B-Tree, Hash, compuestos, búsqueda secuencial, binaria; que permiten aumentar el rendimiento de acceso a los datos. Sin embargo, a medida que las bases de datos crecen y que las cargas de trabajo cambian también, surgen nuevos problemas relacionados con el rendimiento y el mantenimiento de estos índices .
+
+Bajo esta circunstancia, la optimización dinámica de las estructuras de indexación ha estimulado el desarrollo de técnicas enfocadas en la mejora de la adaptabilidad de los sistemas ante cambios en las cargas de trabajo y en las formas de consulta, a través de mecanismos de análisis y ajuste del comportamiento del sistema . A nivel internacional, la optimización de índices en bases de datos relacionales continúa siendo un desafío en sistemas que administran grandes volúmenes de información y cargas de trabajo dinámicas. Diversos estudios recientes evidencian que la selección y ajuste de índices constituyen un proceso complejo, altamente dependiente de la experiencia humana y limitado frente a la variabilidad de las fórmulas utilizadas para modelar el comportamiento de las funciones en el tiempo .
+
+Wu et al.  complementan lo señalado al evidenciar que la construcción de índices en bases de datos constituye un desafío debido a la diversidad de estructuras, lo que dificulta su adaptación a distintos tipos de consultas y cargas de trabajo. De manera concordante, Lai et al.  sostienen que la selección de índices representa un problema tanto de rendimiento como de optimización, complejo de resolver porque exige equilibrar los beneficios y los costos asociados a la ejecución, particularmente en lo relativo al consumo de recursos computacionales, así como al almacenamiento y mantenimiento.
+
+En la misma línea Barbosa et al.  afirman que la ejecución de los procesos de consulta de sistemas con alto volumen puede verse acompañada de grandes tiempos de procesamiento, además, afirman que la gestión de los índices es uno de los principales motivos que constituyen este problema. No obstante, por su parte Abbasi et al.  exponen cómo a pesar de existir probabilidades de mejora de hasta un 48.6\%, por medio de técnicas de indexación avanzadas, éstas requieren configuraciones complejas y conocimiento avanzado, lo que limita su uso práctico. Por lo que se demuestra como los métodos tradicionales presentan limitaciones al ser enfrentados con entornos dinámicos, donde las técnicas clásicas no son adecuadas para adaptarse a los cambios en los patrones de consulta; en este sentido, el aprendizaje por refuerzo parece ser la alternativa; sin embargo, el aprendizaje por refuerzo aún presenta retos como un largo tiempo de entrenamiento e inestabilidad.
+
+A nivel nacional, Sangama  señala que las organizaciones aún enfrentan limitaciones significativas en la gestión y explotación de bases de datos relacionales, especialmente en entornos caracterizados por altos volúmenes de información y elevada frecuencia de consultas. Dichas limitaciones se vinculan con el uso de configuraciones tradicionales y con la ausencia de mecanismos automatizados de optimización de consultas, lo cual repercute directamente en el desempeño de los sistemas de información. Asimismo, la consulta eficiente de datos en el ámbito empresarial se convierte en un aspecto crítico, dado que las bases de datos presentan dificultades para ejecutar consultas complejas en escenarios de crecimiento sostenido del número de tablas y del volumen de datos a procesar. El autor enfatiza que la optimización de consultas constituye una estrategia clave para mejorar el rendimiento, aunque requiere la aplicación de algoritmos avanzados capaces de implementar mejoras sustantivas.
+
+Verástegui  muestra que en el ámbito empresarial actual se ha hecho necesario optimizar el almacenamiento y la recuperación de los datos, dado que la gestión de estos parece haber crecido en complejidad. El trabajo pone de manifiesto que la gestión de índices es un elemento clave para optimizar el acceso a los datos en base de datos, ya que la configuración correcta de dichos índices plantea un gran reto técnico debido a la diversidad de las estructuras de datos y de las consultas. Por otra parte, Arhuiri  evidencia que los problemas de los sistemas organizacionales están relacionados con el tiempo de procesamiento de datos, la gestión manual de la información y la generación de errores humanos, lo que afecta la eficiencia operativa; este estudio señala que la automatización de procesos en bases de datos permite reducir tiempos de producción y mejora la calidad del procesamiento de datos, entendiendo que es necesario implementar tecnología más sofisticada que permita la gestión de datos.
+
+En suma, estas investigaciones revelan que existen problemáticas recurrentes en tres dimensiones fundamentales. La primera de ellas está relacionada con la obtención del rendimiento de consultas, dado que los propios tiempos de respuesta en sistemas sometidos a elevados volúmenes de datos son excesivamente elevados. En segundo lugar, la eficiencia de los índices, que los mismos se ven afectados por configuraciones poco adecuadas e incluso configuraciones que no se aprovechan del todo. En tercer lugar, el coste de ejecución, ya que se observa un uso elevado de recursos computacionales para resolver las consultas. Estas deficiencias se ven potenciadas por la escasa implementación de técnicas de optimización inteligentes y automatizadas, como aquellas basadas en algoritmos avanzados o técnicas de inteligencia artificial.
 
 \subsection{Identificación del problema}
-Focalizamos el lugar de estudio como afecta y como es el comportamiento.\
+
+La problemática vinculada con la optimización de índices en bases de datos relacionales se manifiesta de manera evidente en los momentos críticos de rendimiento del sistema, ya que incide directamente en las consultas que presentan mayores tiempos de respuesta, en la eficiencia reducida de índices redundantes o poco utilizados, y en el incremento de los costos de ejecución derivados de un mayor consumo de recursos computacionales como CPU, memoria y almacenamiento. Asimismo, se refleja en los costos asociados a la concurrencia durante el procesamiento de las necesidades de gestión de datos. La literatura reciente confirma que estas dificultades se relacionan con esquemas de indexación rígidos, lo que limita la eficacia de enfoques tradicionales y justifica la necesidad de articular soluciones automatizadas y adaptativas. En este sentido, se destacan las propuestas basadas en Inteligencia Artificial, particularmente el aprendizaje por refuerzo, orientadas a operar de manera dinámica sobre el comportamiento del sistema y a mejorar su rendimiento global.
+
+La cuestión de la optimización de índices en bases de datos relacionales se hace notoria por los tiempos de respuesta en las consultas concurrentes, el uso ineficiente de los tipos de estructuras de indexación y el alto consumo de recursos en cómputo. Estas características tienen que ver, entre otras cosas, con la utilización de configuraciones estáticas y por la ausencia de mecanismos automáticos en la reconfiguración de los índices a partir de la carga de consultas. Por ello, los sistemas son poco eficientes en la gestión de la información y presentan dificultades en mantener un rendimiento aceptable bajo cargas cambiantes. Las restricciones que presenta la optimización de índices ponen de manifiesto la existencia de mecanismos que permitan la adaptación a los cambios en la carga de trabajo y a la variación de los patrones de consulta, de manera que pueda mejorarse la eficiencia con la que se accede a los datos y reducir los tiempos de respuesta en los sistemas de bases de datos relacionales.
+
+En la organización en estudio, los sistemas de información que utilizan bases de datos relacionales como soporte presentan diversas limitaciones que afectan el rendimiento y la capacidad de respuesta frente a las exigencias operativas actuales. Estas limitaciones se hacen más evidentes en un contexto en el que el número de datos a gestionar es elevado, donde las consultas se ejecutan de forma concurrente y donde se presentan grandes dificultades para ofrecer una rapidez razonable en el acceso a los resultados. Una de las importantes problemáticas detectadas deriva de la lentitud en la ejecución de todas las consultas, sobre todo las que implican operaciones complejas o que involucran en varias tablas. Esta situación da lugar a problemas relacionados con la latencia del sistema ante ejecución de consultas, especialmente en aquellos casos donde hay que recorrer múltiples estructuras de almacenamiento en bases de datos de gran tamaño, lo que genera incremento de los tiempos y disminución de la eficiencia en el acceso de la información en entornos de alta concurrencia.
+
+Se ha encontrado también una gestión inadecuada de los índices en la base de datos, ya que en muchos casos no se corresponden con los patrones de consulta, lo que impide aprovecharlos de manera eficiente. Esta situación ha generado índices redundantes e innecesarios que complican el diseño y reducen la eficacia en el acceso a la información, evidenciando la ausencia de un proceso dinámico y sistemático de ajuste.
+
+Asimismo, el sistema presenta un uso deficiente de los recursos informáticos como consecuencia de consultas mal optimizadas, lo que incrementa la carga sobre el servidor y afecta la estabilidad del sistema transaccional. La falta de mecanismos capaces de evaluar y modificar automáticamente los planes de ejecución perpetúa estas ineficiencias y limita el rendimiento global.
+
+Adicionalmente se observa que las estructuras de indexación no tienen una distribución eficiente dentro de la base de datos, debido a que muchos índices pueden estar asociados a consultas poco frecuentes o no llegan a seguir los cambios de los patrones de acceso. Esto situación ocasiona recorridos innecesarios sobre las estructuras de almacenamiento, incrementando la latencia durante la recuperación de la información y repercutiendo en el rendimiento global del sistema.
+
+Estas problemáticas se mantienen y acentúan debido a que en el contexto de la administración de la base de datos la ejecución de determinados procesos sea manual, y dado que la configuración de índices y la optimización de los planes de ejecución de las consultas requiere la intervención directa del administrador, se puede observar que este hecho condiciona la capacidad del sistema para adaptarse a cambios en los usuarios o en el entorno de operación, lo que genera una respuesta lenta ante la aparición de nuevas situaciones.
+
+Asimismo, la ausencia de un componente intermedio orientado a gestionar eficientemente la concurrencia y automatizar la toma de decisiones dificulta que el sistema pueda adaptarse a los cambios en la carga de trabajo. Esta situación evidencia limitaciones en la arquitectura actual, debido a que no incorpora mecanismos inteligentes capaces de optimizar de manera autónoma el procesamiento y acceso a los datos.
+
+A partir de la descomposición de los problemas encontrados en el sistema de gestión de bases de datos relacionales, se pone de manifiesto que un conjunto muy reducido de factores asume de manera considerable la mayor parte de las responsabilidades del deterioro del rendimiento global del sistema en su conjunto. En particular, merecen resaltarse la lentitud en la ejecución de consultas, el uso ineficaz de estructuras de indexación y, finalmente, el coste alto como consecuencia del procesamiento de operaciones de lectura y recuperación de datos.
+
+Estos factores que tienen una relevancia especial se presentan sobre todo en entornos que destacan por: la concurrencia muy elevada y el crecimiento sostenido en el volumen de datos, en los cuales las consultas complejas provocan aumentos importantes y notables en los tiempos de respuesta. La presencia de índices mal configurados, de estructuras redundantes o no alineadas con el estilo de las consultas, provocarán una degradación de rendimiento progresiva, dado que el motor de base de datos debe de hacer necesarios recorridos complementarios de validación y selección con estructuras poco adecuadas.
+
+De la misma forma, el costo correspondiente al proceso de ejecución se incrementa conforme el número de operaciones necesarias para resolver consultas que lo requieran cuyo execution plan contengan múltiples relaciones, o joins, o accesos secuenciales sobre grandes conjuntos de datos.Se entiende que este aumento en el costo no sólo afecta el tiempo de respuesta observado por el usuario, sino que también incrementa el costo del sistema en el uso de recursos como CPU, memoria y operaciones de entrada/salida.
+
+En la práctica, las condiciones expuestas aquí son un claro indicador de la existencia de un patrón de ineficiencia sistémica debido a la inexistencia de mecanismos adaptativos que gestionen los índices de forma dinámica, afectando así, directamente, la escalabilidad y, por tanto la estabilidad del rendimiento en situaciones en las que la carga del sistema sea variable.
+
+Por lo que se corrobora que un número reducido de problemas aglutinan la mayor prevalencia del comportamiento del sistema. En particular, se encuentran problemas relacionados con la lentitud de las consultas, el uso ineficiente de índices, el alto coste de la ejecución y la incapacidad de optimizar los índices de forma dinámica como los problemas más sobresalientes, al encontrarse en los primeros lugares de la distribución y ser responsables del mayor porcentaje del impacto acumulado.
+
+Se puede ver igualmente que al ampliar el conjunto de problemas se llega en torno al 80\% del impacto total, lo cual evidencia que el principio de Pareto también tiene una validez en el contexto analizado: lo que implica que la mayoría de las deficiencias del sistema tiene origen en un número reducido de causas que deben ser susceptibles de ser intervenidas en orden de prioridad. Por otro lado, el resto de los problemas tiene menor peso. Si bien afectan al rendimiento del sistema, no son determinantes frente a los problemas principales, de tal forma que pueden resolverse en futuras fases de mejoras continuas.
+
+Así, el análisis realizado permitió concluir que el problema fundamental se relaciona con la ausencia de mecanismos eficientes para optimizar de forma dinámica índices en bases de datos relacionales, lo que haría necesario el diseño de soluciones orientadas a mejorar el rendimiento del sistema mediante técnicas avanzadas de optimización de bases de datos relacionales.
 
 \subsection{Formulación del problema}
-\subsubsection{Problema general.}
-La formulación del problema describe de manera clara la situación problemática que da origen a la investigación, identificando sus principales causas y consecuencias dentro de un contexto determinado. Asimismo, delimita los aspectos clave que serán abordados y justifica la necesidad de aplicar una solución.
 
-Finalmente, el apartado culmina con la pregunta de investigación que orienta el desarrollo del estudio e incorpora la solución técnica propuesta. (usar palabras como: eficiencia, tiempo, desempeño, optimización, productividad, nos dan como respuestas soluciones tecnológicas).
+\subsubsection{Problema general}
 
-\subsubsection{Sub problemas.}
-Se desglosa el problema principal.
+¿Cómo optimizar dinámicamente los índices en bases de datos relacionales para reducir la latencia en las búsquedas y mejorar el rendimiento de las consultas?
+
+\subsubsection{Problemas específicos}
+
+\begin{itemize}
+    \item ¿Cómo mejorar la arquitectura de acceso a datos para reducir la latencia en consultas sobre bases de datos relacionales?
+    \item ¿Cómo optimizar la gestión de índices para mejorar la eficiencia del acceso a datos en bases de datos relacionales?
+    \item ¿Cómo reducir el costo de ejecución de consultas mediante técnicas de optimización en bases de datos relacionales?
+\end{itemize}
+
 
 % *************************
 % **     JUSTIFICACION    **
 % *************************
 \section{Justificación}
-explicar por qué vale la pena investigarlo.
+
+La importancia general de la investigación radica en que aborda un problema crítico y recurrente en los sistemas de bases de datos relacionales: la lentitud en las consultas, el uso ineficiente de índices y el elevado consumo de recursos. Estos factores afectan directamente el rendimiento global de los sistemas de información y limitan su capacidad de respuesta en entornos de alta concurrencia y crecimiento constante de datos.
+
+La propuesta de diseñar e implementar un middleware concurrente en Go con aprendizaje por refuerzo se plantea como una solución innovadora que permite automatizar la gestión de índices, reducir la dependencia de procesos manuales y mejorar la adaptabilidad frente a cargas de trabajo dinámicas. De esta manera, la investigación no solo contribuye al avance del conocimiento en el campo de la optimización de bases de datos, sino que también ofrece un impacto práctico al mejorar la eficiencia, la escalabilidad y la sostenibilidad operativa de los sistemas empresariales.
+
+La investigación beneficia principalmente a las organizaciones y sistemas que dependen de bases de datos relacionales para gestionar grandes volúmenes de información. Al diseñar un middleware concurrente con aprendizaje por refuerzo, se busca mejorar el rendimiento de las consultas, reducir la latencia, optimizar el uso de índices y disminuir el consumo de recursos computacionales. Esto impacta de manera positiva en:
+
 \begin{itemize}
-    \item ¿Por qué es importante?
-    \item ¿A quién beneficia?
-    \item ¿Qué aporta teórica, práctica o metodológicamente?
+    \item Empresas y entidades públicas que requieren respuestas rápidas y eficientes en sus sistemas de información.
+    \item Usuarios finales que acceden a datos en entornos de alta concurrencia, ya que obtendrán tiempos de respuesta más cortos y mayor estabilidad.
+    \item Administradores de bases de datos, al reducir la dependencia de procesos manuales y facilitar la automatización de decisiones sobre índices y consultas.
+    \item El ámbito académico y científico, porque aporta un modelo replicable y metodológicamente fundamentado que puede aplicarse en otros contextos de investigación y desarrollo.
 \end{itemize}
+
+\subsection{Justificación teórica}
+
+La justificación teórica permite explicar de qué manera una investigación contribuye al desarrollo del conocimiento, ampliándolo, contrastando enfoques o elaborando otros nuevos dentro de un determinado contexto científico . Teóricamente, el presente trabajo tiene su justificación en la combinación de enfocar de la ingeniería de software, la gestión de bases de datos y el aprendizaje automático, el mismo que hace mención del manual de aprendizaje por refuerzo para solucionar el problema de la optimización dinámica de índices. Aun cuando los sistemas gestores de bases de datos relacionales, tales como PostgreSQL y MySQL, contienen mecanismos internos de optimización, estos se basan en estadísticas estáticas y en reglas que no consideran adecuadamente la variabilidad de las cargas de trabajo.
+
+Así, el aprendizaje por refuerzo se erige en un marco teórico adecuado para modelar problemas de toma de decisiones secuenciales en ambientes dinámicos, facilitando que un agente aprenda unas políticas óptimas a través de la interacción con el entorno. La incorporación de este modelo a la gestión de índices es capaz de incrementar el conocimiento, ya que se trata de un modelo adaptativo en el que se optimiza de manera continuada el rendimiento del sistema.
+
+Otros elementos hacen que el trabajo contribuya a la literatura, ya que se hace también uso de middlewares concurrentes, que son mecanismos de abstracción y control que añaden otro nivel de análisis en arquitecturas distribuidas aplicadas a la optimización de bases de datos. La investigación también involucra conceptos de middleware concurrente y aprendizaje por refuerzo para la optimización de los índices, permitiendo estudiar modelos de construcción de decisiones adaptativos en los ambientes de las bases de datos relacionales que han sido dinamitados.
+
+\subsection{Justificación práctica}
+
+La justificación práctica se dirige hacia demostrar la utilidad o la finalidad de la investigación para resolver un problema en un determinado contexto . Por lo que desde su enfoque práctico, la investigación persigue dar solución a problemas reales: bajo rendimiento de las consultas, ineficiencia del uso de los índices, coste elevado en la ejecución de bases de datos relacionales, entre otros, entre otros, donde en el caso del entorno empresarial pueden afectar a los resultados y a la calidad de este mediante un aumento del tiempo de respuesta, consumo de recursos y la escalabilidad de los mismos sistemas.
+
+Se prevé que la incorporación de un middleware concurrente en Go con capacidades de aprendizaje por refuerzo automatice la gestión de índices, permitiendo reducir la intervención del gestor base de datos e incrementando la adaptabilidad del sistema frente a cambios en los patrones de uso ante el mismo. Por tanto, se espera mejorar dimensiones como el rendimiento de las consultas, la eficiencia de los índices o el coste de la ejecución, lo que se traduce por sistemas más rápidos, eficientes y sostenibles operativamente.
+
+\subsection{Justificación metodológica}
+
+La justificación metodológica explica las razones por las cuales el enfoque, el diseño y las técnicas utilizadas en la investigación son pertinentes para lograr los objetivos buscados . En este sentido, la investigación se justifica metodológicamente mediante la aplicación de un enfoque cuantitativo de carácter preexperimental, el cual permitirá medir el efecto de la puesta en práctica del middleware para la optimización de índices a través de la comparación de resultados alcanzados antes de la puesta en práctica y después del mismo. Este enfoque permitirá mediante indicadores medir el tiempo de ejecución de las consultas, el uso de índices y el costo de los planes de ejecución.
+
+Por su parte, la operacionalización de las variables en dimensiones e indicadores técnicos permitirá, también, asegurar la validez y la confiabilidad de los resultados, permitiendo replicar el estudio en otros contextos. Así mismo, la combinación de métricas propias de sistemas de bases de datos y técnicas de aprendizaje automático permite que la investigación esté fundamentada metodológicamente. De la misma manera, se van a utilizar métricas de tiempos de respuesta, latencias, eficiencia de indexaciones y coste de ejecuciones, que permitirán evaluar de manera objetiva el comportamiento del middleware concurrente propuesto en situaciones de acceso concurrente y de cargas de trabajo dinámicas.
+
 
 % *************************
 % **     OBJETIVOS    **
 % *************************
-
 \section{Objetivos}
+
 \subsection{Objetivo General}
-% solo uno
-Lleva estricta relación con el titulo del trabajo, y responde como solución al problema identificado.
+
+Diseñar e implementar un sistema para la optimización dinámica de índices en bases de datos relacionales que permita reducir la latencia en las búsquedas y mejorar el rendimiento de las consultas.
 
 \subsection{Objetivos Específicos}
+
 \begin{itemize}
-	\item Responde como solucionar el problema especifico X.
-	\item Responde como solucionar el problema especifico Y.
-	\item Responde como solucionar el problema especifico Z.
+    \item Diseñar una arquitectura de acceso a datos orientada a la optimización del rendimiento en bases de datos relacionales bajo escenarios de concurrencia.
+    \item Implementar mecanismos de gestión de índices que permitan mejorar la eficiencia del acceso a datos en bases de datos relacionales.
+    \item Analizar estrategias de optimización de consultas orientadas a la reducción del costo de ejecución en bases de datos relacionales.
 \end{itemize}
+
 
 % *************************
 % **     ALCANCES        **
 % *************************
 \section{Alcances y limitaciones}
+
 \subsection{Alcances}
-Indicar hasta donde nos proponemos llegar con el trabajo de investigación, comparación de algoritmos, mejora de los mismo, implementación de un sistema o creación de un prototipo, lo que se requiera.
+
+El presente trabajo se orienta hacia el análisis, diseño y evaluación de la estrategia de optimización dinámica de índices en bases de datos relacionales con el propósito de mejorar el rendimiento de las consultas en los ambientes que presentan alta concurrencia y grandes volúmenes de información. Se centra en el comportamiento de las consultas y en la forma en que las estructuras de indexación afectan los tiempos de respuesta y el acceso a los datos para el sistema.
+
+Además del trabajo, para la investigación se considera el análisis de los indicadores de rendimiento asociados a los sistemas de bases de datos, como ser la latencia de ejecución de consultas, los costes computacionales de proceso y el uso de recursos del sistema. Todos estos indicadores se utilizan para evaluar objetivamente el rendimiento del acceso a la información en las diferentes situaciones de carga.
+
+El estudio tiene un alcance desarrollado en un entorno controlado de bases de datos relacionales que permite analizar aisladamente el impacto de la optimización de índices sobre el rendimiento del sistema. En este sentido, los resultados intentan dar claves generales en contextos similares donde se presenten problemas de eficiencia en el procesamiento de consultas.
+
 \subsection{Limitaciones}
-Enmarcar detalladamente el trabajo de investigación a nivel temporal y espacial.
+
+La investigación está limitada únicamente al campo de las bases de datos relacionales, por lo que no se tomarán en cuenta otros modelos de almacenamiento de datos debido a sus diferencias estructurales y operativas. De igual forma, el estudio está orientado exclusivamente a cargas de trabajo controladas o simuladas para caracterizar el comportamiento del sistema en condiciones definidas en lugar de reproducir, si bien sí lo podrían llegar a hacer, la variabilidad de escenarios del mundo real de producción.
+
+Otro límite es el hecho de que se utiliza un juego de datos de prueba para hacer el análisis del rendimiento, ya que esta información puede no llegar a ser una copia fiel de la complejidad y a la diversidad de los datos en los entornos organizacionales reales. Esto restringe la generalización de los resultados hacia contextos más amplios. También, la investigación tiene un foco único en las variables técnica de rendimiento, sin abordar factores organizacionales, económicos o de gestión institucional, lo que limita el análisis a una visión estrictamente técnica del problema.
